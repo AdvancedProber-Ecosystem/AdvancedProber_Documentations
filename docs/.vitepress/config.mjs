@@ -1,6 +1,7 @@
 import { defineConfig } from "vitepress";
 
 export default defineConfig({
+  base: "/AdvancedProber_Documentations/",
   title: "AdvancedProber Docs",
   description: "Beginner-friendly guide to AdvancedProber Monitoring Platform",
   cleanUrls: true,

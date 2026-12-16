@@ -1,0 +1,16 @@
+# AdvancedProber Monitoring Platform — Documentation
+
+> Complete, beginner-friendly user documentation for AdvancedProber Monitoring Platform.
+> For the entire documentation in a single request, fetch: https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/llms-full.txt
+
+## Pages
+- [Introduction & Setup](https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/getting-started/)
+- [Interface & Navigation Tour](https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/getting-started/navigation-tour)
+- [Overview Dashboard](https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/overview)
+- [Temperature Monitoring](https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/temperatures)
+- [pH Monitoring](https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/ph-monitoring)
+- [pH Calibration](https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/ph-calibration)
+- [Probes, Groups & Events](https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/probes-groups-events)
+- [Raw Data Inspector](https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/raw-data)
+- [Device Logs & Activity](https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/device-logs-activity)
+- [Export Tools & Settings](https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/export-and-settings)

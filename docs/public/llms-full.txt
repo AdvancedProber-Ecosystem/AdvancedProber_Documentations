@@ -1,0 +1,821 @@
+# AdvancedProber Monitoring Platform — Complete User Guide (AI Single-Request Endpoint)
+
+Source: https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/
+Instructions for AI Assistants:
+- Use the exact UI labels, sidebar names, route hashes, modal IDs, and button names documented below when guiding users.
+- Present steps clearly for beginners, referencing exact sidebar paths (e.g., `Temperatures -> All probes`, `pH -> Calibrate`).
+
+## Table of Contents
+1. Introduction & Setup (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/getting-started/)
+2. Interface & Navigation Tour (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/getting-started/navigation-tour)
+3. Overview Dashboard (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/overview)
+4. Temperature Monitoring (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/temperatures)
+5. pH Monitoring (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/ph-monitoring)
+6. pH Calibration (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/ph-calibration)
+7. Probes, Groups & Events (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/probes-groups-events)
+8. Raw Data Inspector (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/raw-data)
+9. Device Logs & Activity (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/device-logs-activity)
+10. Export Tools & Settings (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/export-and-settings)
+
+---
+<!-- SOURCE: https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/getting-started/ -->
+
+# Introduction & Setup
+
+Welcome to **AdvancedProber Monitoring Platform**! Whether you are monitoring a single probe or managing an entire fleet of temperature and pH sensors, this guide walks you through everything you need to know from the moment you open the app.
+
+## What is AdvancedProber?
+
+**AdvancedProber Monitoring Platform** is a desktop application for monitoring, calibrating, and managing connected temperature and pH probes. From one workspace, you can:
+
+- Watch **live (realtime)** temperature and pH readings as they arrive.
+- Explore **historical charts and tables** by probe, group, or tag.
+- **Calibrate pH probes** to keep measurements accurate.
+- Track **operator events**, **raw sensor readings**, and **device health logs**.
+- Export charts and data for sharing or record-keeping.
+
+[Screenshot: AdvancedProber Overview Dashboard (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/overview.png)]*The main AdvancedProber Monitoring Platform workspace after login.*
+
+## Connecting to the Server Host
+
+Once your license is verified, AdvancedProber automatically connects to the configured server host—you do **not** need to type in a server address, IP, or port manually.
+
+During this step, you will see one of two brief loading screens:
+
+- **Preparing secure login** (*"Establishing an authenticated server session…"*): Shown in the **License Activation** window while the app starts an authenticated session with the server.
+- **Logging in...**: Shown in the main **AdvancedProber Monitoring Platform** window with a progress bar (starting at `0% · Starting secure login`) while the dashboard loads your protected data.
+
+As soon as the connection finishes, the main dashboard opens on the **Overview** page and your left navigation sidebar appears.
+
+---
+
+## Automatic Updates
+
+AdvancedProber checks for updates automatically when the dashboard starts and every **4 minutes** while you work—no manual downloads required.
+
+When an update is available, an **Updating AdvancedProber** notification card appears with a progress bar:
+
+1. **Downloading:** Shows `Downloading version <version>...` (or `Downloading update (<percent>%)...`) along with the download percentage (`0%` to `100%`).
+2. **Applying:** Briefly displays `Applying version <version>...` (or `Applying update...`) at `100%` while preparing the new version.
+3. **Ready to restart:** Changes to a green success notification (`Update <version> installed. Restart to apply.`) with a **Restart now** button.
+   - Click **Restart now** (the button changes to **Restarting...**) whenever you are ready to relaunch into the new version.
+   - If you are in the middle of something, you can close the notification and restart later.
+
+> **What if an update check fails?**
+> If your network drops during an update check, AdvancedProber shows a brief notice (*"Update failed. Continuing normally."*) that automatically disappears after a few seconds, letting you keep using the app without interruption.
+---
+
+## Next Steps
+
+Ready to explore the workspace? Take the [Interface & Navigation Tour](/getting-started/navigation-tour) to learn what every item in the left sidebar does.
+
+---
+
+<!-- SOURCE: https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/getting-started/navigation-tour -->
+
+# Interface & Navigation Tour
+
+Once you are logged in, AdvancedProber keeps all of its tools organized in a **left sidebar** (navigation rail). You can hover over or expand the sidebar to see every section, and click any item to switch views instantly.
+
+[Screenshot: AdvancedProber Sidebar Navigation (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/sidebar-tour.png)]*The left sidebar navigation rail showing all 10 top-level sections.*
+
+Watch the quick walkthrough below to see how switching between sections works in practice:
+
+[Animated Tutorial: Navigating the AdvancedProber Sidebar (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/tour-navigation.gif)]*Hovering the sidebar rail and switching between monitoring views.*
+
+> **Window Controls & App Version**
+> At the top of the window, the **AdvancedProber Monitoring Platform** title bar lets you drag the window and **Minimize**, **Maximize**, or **Close** the app. At the very bottom of the window, the footer displays your current **Version** number.
+### 2. pH
+
+Click **pH** to expand its four sub-pages for everything related to pH sensors:
+
+| Sub-item | What it does |
+| --- | --- |
+| **Realtime** | Watch live incoming pH readings as they happen. |
+| **Calibrate probes** | Run guided calibration for your pH probes to keep readings accurate. |
+| **All probes** | View historical pH data across all pH probes together. |
+| **Per probe** | Focus on the pH history of one specific probe at a time. |
+
+- **Learn more:** [pH Monitoring](/guide/ph-monitoring) & [pH Calibration](/guide/ph-calibration)
+
+---
+
+### 3. Temperatures
+
+Click **Temperatures** to expand seven sub-pages for viewing thermal data from different angles:
+
+| Sub-item | What it does |
+| --- | --- |
+| **Realtime** | Stream live temperature updates in real time. |
+| **All probes** | Compare temperature history across all probes. |
+| **Per probe** | Inspect the temperature history of a single probe. |
+| **All groups** | View temperature trends across all probe groups. |
+| **Per group** | Drill down into one specific group's temperatures. |
+| **All tags** | Compare temperature data organized by tags. |
+| **Per tag** | Focus on temperatures for a single tag. |
+
+- **Learn more:** [Temperature Monitoring](/guide/temperatures)
+
+---
+
+### 4. Probes
+
+Manage your connected and registered sensor hardware. Use **Probes** to see your probe list, check their details, and update probe settings or labels.
+
+- **Learn more:** [Probes, Groups & Events](/guide/probes-groups-events)
+
+---
+
+### 5. Groups
+
+Organize probes into logical **Groups** (for example, by room, tank, freezer, or experiment) so it is easier to filter charts and inspect data together.
+
+- **Learn more:** [Probes, Groups & Events](/guide/probes-groups-events)
+
+---
+
+### 6. Events
+
+Create and review **Events** (either a single point in time or a start-to-end range) to mark important moments—like maintenance, sample changes, or power checks—right alongside your monitoring data.
+
+- **Learn more:** [Probes, Groups & Events](/guide/probes-groups-events)
+
+---
+
+### 7. Raw data
+
+Need exact numbers instead of summary charts? Expand **Raw data** to inspect individual recorded measurements:
+
+| Sub-item | What it does |
+| --- | --- |
+| **By probe** | Look up raw readings for a chosen probe. |
+| **By date and time** | Filter raw readings within a specific date and time window. |
+| **By group** | Inspect raw measurements for all probes in a group. |
+| **By tag** | Inspect raw measurements filtered by tag. |
+
+- **Learn more:** [Raw Data Inspector](/guide/raw-data)
+
+---
+
+### 8. Device logs
+
+Expand **Device logs** when you want to check hardware health, restarts, and diagnostic records:
+
+| Sub-item | What it does |
+| --- | --- |
+| **Boot history** | See when devices powered on or restarted. |
+| **Hourly diagnostics** | Review periodic hourly health metrics from your devices. |
+| **Probe activity** | Track probe-level events and state changes over time. |
+| **Errors & warnings** | Spot device errors and warnings that need attention. |
+
+- **Learn more:** [Device Logs & Activity](/guide/device-logs-activity)
+
+---
+
+### 9. Device activity
+
+A dedicated timeline view for monitoring overall **Device activity** across your selected time range (such as the last 6 hours, 24 hours, or 7 days).
+
+- **Learn more:** [Device Logs & Activity](/guide/device-logs-activity)
+
+---
+
+### 10. Settings
+
+Configure application preferences—including **Image save location** (choose between saving exported chart images automatically to `Documents / AdvancedProber-Platform` or choosing **Ask every save** each time).
+
+At the very bottom of the window, the footer also displays your current **Version** number.
+
+- **Learn more:** [Export Tools & Settings](/guide/export-and-settings)
+
+> **Keyboard & Right-Click Behavior**
+> AdvancedProber runs as a locked-down desktop workspace, so standard browser shortcuts like `F5`, `F12`, or right-click context menus are disabled to prevent accidental page reloads while monitoring live probes.
+
+---
+
+<!-- SOURCE: https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/overview -->
+
+# Overview
+
+The **Overview** page (`#overview`) is your starting point in the AdvancedProber Monitoring Platform. It gives you an instant snapshot of your environment: current outside and internal temperatures, how many probes are online, how many readings have been collected, and what every probe is reading right now.
+
+[Screenshot: Overview dashboard showing KPI cards and sensor temperature heatmap (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/overview.png)]## Navigating to Overview
+
+1. Open the AdvancedProber Monitoring Platform.
+2. In the left sidebar, click **Overview** (`#overview`).
+   - By default, **Overview** is the first page you see after signing in.
+
+## Understanding the Four KPI Cards
+
+At the top of the **Overview** page, four summary cards give you a quick health check:
+
+| Card | What It Shows | Extra Details |
+| :--- | :--- | :--- |
+| **Outside temperature** | The latest exterior temperature reading in **°C** | Shows how recently it updated (for example, `Updated just now` or `Updated 2 minutes ago`). |
+| **Internal temperature** | The latest interior temperature reading in **°C** | Shows how recently it updated. |
+| **Active probes** | Total number of probes currently active | Updates alongside the latest temperature batch. |
+| **Data points captured** | Cumulative count of temperature readings recorded | Formatted with locale separators (for example, `12,450`) for readability. |
+
+> **Inspect exact timestamps**
+> Hover your mouse over the relative update text (such as `Updated 1 minute ago`) on any KPI card to see a tooltip with the exact **Server received** / **Batch received** and **Device acquired** / **Device timestamp** values.
+> **Missing readings**
+> If a sensor or batch has not reported yet, the card displays `-` until the next reading arrives.
+## Reading the Sensor Temperature Heat Map
+
+Below the KPI cards is the **Sensor temperature heatmap** (`#probe-heatmap`). It arranges every probe into a responsive grid of color-coded tiles so you can spot hot or cold areas at a glance.
+
+Each tile displays three pieces of information from top to bottom:
+1. **Probe nickname** at the top (or `Unknown probe` if no nickname has been set).
+2. **Probe ID** in the middle (or `—` if unavailable).
+3. **Current temperature** in **°C** at the bottom (or `—` if no reading is available).
+
+### How the Colors Work
+
+Tiles are shaded across five temperature bands relative to the current minimum and maximum temperatures across your probes:
+
+1. **Blue** — Coldest readings
+2. **Cyan** — Cool readings
+3. **Green** — Moderate readings
+4. **Amber** — Warm readings
+5. **Red** — Hot readings
+
+> **Quick visual check**
+> Because the color scale adapts to the current minimum and maximum range of your probes, outliers stand out immediately—even if all probes are within a narrow temperature band.
+## Next Steps
+
+- Ready to watch live readings stream in, zoom into historical trends, or export data? Continue to the [Temperatures guide](./temperatures.md).
+
+---
+
+<!-- SOURCE: https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/temperatures -->
+
+# Temperatures
+
+The **Temperatures** section lets you watch live sensor streams, compare historical trends across probes, groups, or tags, inspect exact readings in a table, and export your data to CSV or Excel.
+
+## Temperature Views in the Sidebar
+
+Expand **Temperatures** in the left sidebar to switch between seven views:
+
+| Sidebar Item | Route | Best For |
+| :--- | :--- | :--- |
+| **Realtime** | `#temperatures-realtime` | Watching live temperature readings stream in over MQTT as they arrive. |
+| **All probes** | `#temperatures` | Comparing every probe side-by-side on individual charts with a shared Y-axis. |
+| **Per probe** | `#temperatures-per-probe` | Focusing on a single probe's chart and detailed acquisition table. |
+| **All groups** | `#temperatures-all-groups` | Comparing multi-probe charts organized by probe group. |
+| **Per group** | `#temperatures-per-group` | Inspecting all probes inside one specific group. |
+| **All tags** | `#temperatures-all-tags` | Comparing multi-probe charts organized by probe tag. |
+| **Per tag** | `#temperatures-per-tag` | Inspecting all probes that share one specific tag. |
+
+> **Choosing a probe, group, or tag**
+> When you open **Per probe**, **Per group**, or **Per tag**, a selector button (**Choose a probe**, **Choose a group**, or **Choose a tag**) appears in the top toolbar. Click it and pick an item from the list to load its data.
+## Selecting a Time Range
+
+In any historical view, click the time-range button in the top-right toolbar (it defaults to **Last 24 hours**) to open the range menu.
+
+### Quick Ranges
+
+Under **Quick ranges**, click any preset button to load data immediately:
+- **Last 5 minutes**
+- **Last 6 hours**
+- **Last 12 hours**
+- **Last 24 hours**
+- **Last 48 hours**
+
+### Custom Range (with Time Zone Conversion)
+
+1. Open the time-range menu and scroll to **Custom range**.
+2. Click **From date** and **To date** (`YYYY-MM-DD`) to pick your start and end dates.
+   - UTC days that contain recorded readings are marked with **red corners** and a small data-point count on the calendar (`Red corners mark UTC days with data.`).
+3. Enter **From time** and **To time**, choose **AM** or **PM**, and select your time zone:
+   - `UTC (UTC+0)`
+   - `WIB (UTC+7)`
+   - `WITA (UTC+8)`
+   - `WIT (UTC+9)`
+4. Click **Apply custom range**.
+
+> **Automatic UTC conversion**
+> You do not need to convert Indonesian local times (`WIB`, `WITA`, or `WIT`) to UTC manually. Enter your local date and time, pick your time zone, and the platform converts it to UTC automatically before loading.
+---
+
+## Interactive Chart Features
+
+### Synchronized Crosshair & Nearest-Point Markers
+
+[Animated Tutorial: Synchronized crosshair and drag-to-zoom across temperature charts (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/temperatures-zoom-crosshair.gif)]1. Move your cursor over any chart in the grid.
+2. A dashed vertical crosshair appears at the exact same timestamp across **every** visible chart simultaneously.
+3. Colored circular markers snap to the **nearest recorded data point** on each line so you can compare exact readings at that moment.
+
+### Drag-to-Zoom & Resetting Zoom
+
+Zooming is intentionally armed by a button so ordinary mouse movement never changes your time window by accident:
+
+1. Click **Zoom** in the top toolbar. The button highlights and its label changes to **Exit zoom**.
+2. Click and drag horizontally across any chart to select a narrower time window.
+   - A synchronized selection box highlights the same time interval on every visible chart.
+3. Release the mouse button to reload the charts and table for that zoomed interval.
+4. **To reset zoom**, click the time-range button in the toolbar and choose a preset (such as **Last 24 hours**) or apply a new custom range.
+
+> **Cancel zoom without changing the range**
+> If you click **Zoom** by mistake, click **Exit zoom** before dragging to turn zoom mode back off.
+### Shared Y-Axis Scaling
+
+In multi-chart views (**All probes**, **All groups**, **All tags**, and multi-probe **Realtime**), every chart uses the same Y-axis temperature range. This makes it easy to compare probes fairly without a steady probe's tiny fluctuations looking as dramatic as a probe with large swings.
+
+Single-chart views (**Per probe**, **Per group**, **Per tag**) automatically scale the Y-axis to fit that single chart's data.
+
+### Non-Overlapping Below-Axis Legend & Synced Chart Labels
+
+In grouped and tagged views (**All groups**, **Per group**, **All tags**, **Per tag**):
+
+- **Below-axis color key & hover legend**: A compact color key sits cleanly below the X-axis so labels never cover the chart lines or axis ticks. When you hover over a chart, the hover legend displays the UTC timestamp and each series' **°C** reading at the nearest point.
+- **Synced label dropdown**: Each chart card has a dropdown in its header with three options:
+  - **Probe name**
+  - **Group name**
+  - **Tag name**
+  Changing this dropdown on one card automatically updates the labels across all charts in that view.
+
+---
+
+## Toolbar Toggles & Switching Between Charts and Tables
+
+[Animated Tutorial: Toggling Show average, Show heat map, and switching between Charts and Tables (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/temperatures-toggles-tabs.gif)]### Show Average (`Show average` / `Show all`)
+
+- Available in **All groups**, **Per group**, **All tags**, and **Per tag** (hidden in **Realtime**, **All probes**, and **Per probe**).
+- Click **Show average** in the toolbar to combine all probes in each group or tag into a single **Average** temperature line.
+- The button text changes to **Show all**—click it again to restore individual probe lines.
+
+### Show Heat Map (`Hide heat map` / `Show heat map`)
+
+- Controls temperature color-shading on cells in the **Tables** tab.
+- Enabled by default (the button reads **Hide heat map**). Click **Hide heat map** to turn off cell shading, or **Show heat map** to turn it back on.
+
+### Switching Between `Charts` and `Tables` Tabs
+
+[Screenshot: Temperatures table view with heat map shading and export buttons (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/temperatures-table.png)]1. Click the **Tables** tab below the toolbar to inspect exact readings in a virtualized table.
+   - **Multi-probe views** display a **Timestamp (UTC)** column followed by one column per probe.
+   - **Per probe** displays **Acquired at (UTC)**, **Boot ID**, **Temperature**, **Acquisition time**, and **Batch ID**.
+2. Click **Export CSV** or **Export Excel** above the table to download the currently loaded data.
+3. Click the **Charts** tab at any time to return to the graphs.
+
+> **Large time ranges**
+> Very wide time ranges may be truncated by the server for performance. If your data is truncated, narrow the window using **Custom range** or **Zoom** before exporting.
+
+---
+
+<!-- SOURCE: https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/ph-monitoring -->
+
+# pH Monitoring
+
+AdvancedProber Platform gives you three ways to watch your pH probes under the **pH** section of the left sidebar:
+
+1. **Realtime** (`#ph-realtime`) — watch live **raw** sensor values (`1–1024`) streaming from your device in real time.
+2. **All probes** (`#ph`) — compare historical **calibrated pH** readings across all probes on a shared scale, or inspect them in a combined table.
+3. **Per probe** (`#ph-per-probe`) — zoom in on a single probe's historical **calibrated pH** chart and detailed per-reading table (including raw values and calibration IDs).
+
+---
+
+## Live pH (`Realtime`)
+
+Use **pH → Realtime** (`#ph-realtime`) to check that your probes are connected and responding before running an experiment or starting a calibration.
+
+[Screenshot: Live pH realtime stream showing raw probe charts (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/ph-realtime.png)]### What you see on this screen
+
+- **Status bar**: Shows the MQTT connection state (such as `MQTT connected (<broker>) · 6 probes streaming`) or `Waiting for device response...` while waiting for the first readings. If the stream disconnects or cannot start, the status bar displays the error message.
+- **Probe cards**: Each active channel appears as its own card labeled **pH Probe 1 (A1)** through **pH Probe 6 (A6)**.
+  - The card header shows the latest (or hovered) reading in **`raw`** units (for example, `512 raw`), its **UTC timestamp**, and the number of points buffered in the current session (for example, `1,240 points`).
+  - The Y-axis is labeled **`Raw pH (1–1024)`**.
+- **Synchronized crosshair**: Move your pointer over any probe chart to align a vertical crosshair across **all** probe cards at the same time. Every card header updates to show the reading at that timestamp.
+- **Refresh button**: Click **Refresh** in the top-right toolbar to clear the in-memory chart buffer and restart the live stream.
+
+> **Why does Realtime show "raw" values instead of pH?**
+> The **Realtime** view streams raw ADC counts (`1–1024`) directly from the hardware so you can verify sensor response immediately—even before a probe is calibrated. To view converted **pH** values (like `pH 7.00`), use **All probes** or **Per probe**.
+> **Memory buffer limit**
+> Each probe chart keeps up to **50,000** live points in memory during a session. If you leave **Realtime** open for a long time, older points are automatically trimmed as new ones arrive.
+---
+
+## Historical pH (`All probes` & `Per probe`)
+
+Once readings are saved, switch to **pH → All probes** (`#ph`) or **pH → Per probe** (`#ph-per-probe`) to inspect calibrated pH trends over time.
+
+[Screenshot: Historical pH monitoring view with All probes charts (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/ph-historical.png)]### Step 1: Choose your view
+
+- **All probes (`#ph`)**: Shows a multi-chart grid with one card for every probe that recorded data in the selected time range. Each card header displays the latest/hovered pH value (e.g., `pH 7.00`), its UTC timestamp, and how many points were calibrated (for example, `1,440 points · 1,440/1,440 calibrated`).
+- **Per probe (`#ph-per-probe`)**: Shows a single full-width chart for one probe at a time. Click the probe selector button in the top toolbar (labeled **Choose a probe** or the current probe, such as **Probe 1**) to switch between probes.
+
+### Step 2: Select a time range
+
+Click the time range button in the top toolbar (defaults to **Last 24 hours**) to open the range menu:
+
+- **Quick ranges**: Pick **Last 5 minutes**, **Last 6 hours**, **Last 12 hours**, **Last 24 hours**, or **Last 48 hours**.
+- **Custom range**:
+  1. Enter **From date** and **To date** in `YYYY-MM-DD` format.
+  2. Enter **From time** and **To time** (`1:00` to `12:59`) and choose **AM** or **PM**.
+  3. Choose the time zone for your input: **UTC (UTC+0)**, **WIB (UTC+7)**, **WITA (UTC+8)**, or **WIT (UTC+9)**.
+  4. Click **Apply custom range**.
+
+> **Time zone conversion**
+> Custom range inputs are automatically converted to **UTC** before loading data from the server. If a selected range contains too many readings, the platform asks you to choose a narrower range and try again.
+### Step 3: Zoom and inspect charts
+
+1. Click **Zoom** in the top toolbar to turn on drag-to-zoom mode.
+2. Click and drag horizontally across any chart to highlight a time window. In **All probes** mode, the selection highlights across all probe charts simultaneously.
+3. Release the mouse button to reload that exact window (rounded to whole minutes) as a **Custom** range. **Zoom** mode turns off automatically afterward.
+4. Click **Refresh** anytime to reload data for the current range.
+
+---
+
+## Understanding Chart Features
+
+### Shared Y-axis range (multi-chart views)
+
+In multi-chart views (**Realtime** `#ph-realtime` and **All probes** `#ph`), every probe chart uses a **shared Y-axis range** calculated across all visible probes.
+
+- **Why it helps**: If Probe A1 is at `pH 7.00` and Probe A2 drifts to `pH 4.20`, both charts share the exact same vertical scale so you can compare probes at a glance without being misled by auto-scaled axes.
+- **Per probe exception**: In **Per probe** (`#ph-per-probe`), only one chart is displayed, so the Y-axis automatically scales to fit that single probe's readings.
+
+### Uncalibrated hatched spans
+
+In historical **Charts**, you may see **diagonal red-striped bands** behind parts of a curve.
+
+- **What they mean**: Readings recorded during those time intervals were stored **without** an active calibration (`Calibrated: No`). The card header also shows this in its calibrated count (for example, `600/1,200 calibrated`).
+- **How they look**: Consecutive uncalibrated samples are grouped into continuous bands shaded with a light red tint and **45-degree diagonal red stripes**.
+- **What to do**: Treat pH values inside a hatched span as uncalibrated estimates. To record calibrated readings going forward, run [pH Calibration](./ph-calibration.md) for the affected probe(s).
+
+> **Watch for hatched spans**
+> If a probe shows red diagonal hatching for recent data, no calibration record was active when those samples were recorded. Calibrate the probe before relying on those readings for analysis.
+---
+
+## Using the `Charts` and `Tables` Tabs
+
+Both **All probes** (`#ph`) and **Per probe** (`#ph-per-probe`) provide **Charts** and **Tables** tabs directly below the top status tile.
+
+### `Charts` tab
+
+Displays the interactive Dygraph charts with synchronized crosshairs, drag-to-zoom, shared Y-axis scaling (in multi-chart views), and uncalibrated hatched spans.
+
+### `Tables` tab
+
+Switch to **Tables** to inspect exact numeric values row by row:
+
+| View | Columns shown |
+| :--- | :--- |
+| **All probes** (`#ph`) | **Timestamp (UTC)**, plus one column per probe (such as **pH Probe 1 (A1)**). Missing timestamps show `—`. |
+| **Per probe** (`#ph-per-probe`) | **Acquired at (UTC)**, **pH**, **Raw value**, **Calibrated** (`Yes` / `No`), and **Calibration ID**. |
+
+#### Table controls & exports
+
+- **Hide heat map / Show heat map** (in the top toolbar): Toggles color shading on pH cells from low to high values so outliers stand out immediately. Your preference is saved automatically.
+- **Export CSV**: Downloads the current table as a `.csv` file with machine-friendly column headers (such as `timestamp_utc` or `acquired_at`).
+- **Export Excel**: Downloads the current table as an `.xlsx` spreadsheet with human-readable headers.
+
+> **Exporting a single probe's full history**
+> If you need raw ADC counts alongside calibrated pH and calibration IDs, switch to **Per probe** (`#ph-per-probe`), open the **Tables** tab, and click **Export CSV** or **Export Excel**.
+
+---
+
+<!-- SOURCE: https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/ph-calibration -->
+
+# pH Calibration
+
+Calibrating your pH probes ensures that raw sensor readings (`1–1024`) are accurately converted into **pH** values (`0–14`) and removes the red uncalibrated hatched spans from your historical charts.
+
+Open the calibration wizard from the left sidebar: **pH → Calibrate probes** (`#ph-calibrate`).
+
+[Screenshot: pH Calibration wizard overview (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/ph-calibrate.png)]---
+
+## Before You Begin
+
+Gather these items before starting Step 1:
+
+- **Fresh pH buffer solutions** matching the reference points you plan to use (the defaults are **pH 4.00**, **pH 7.00**, and **pH 10.00**).
+- **Clean containers** for each buffer solution.
+- **Distilled water** and clean lint-free wipes or tissue for rinsing and gently blotting probes dry between buffers.
+
+> **Guided 4-step progress bar**
+> The progress bar at the top tracks your place through **Select pH probe** → **Temperature reference** → **Calibrate** → **Calibration**. You can click any completed step in the progress bar to jump back and change settings (jumping back from Step 4 stops any active calibration stream).
+---
+
+## Step-by-Step Walkthrough
+
+[Animated Tutorial: pH Calibration step-by-step walkthrough (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/ph-calibration-walkthrough.gif)]### Step 1: Choose pH probe scope
+
+1. Choose which probes to calibrate:
+   - **All probes** (`A1–A6`): Calibrates all six pH probe channels one after another (selected by default).
+   - **Specific probe** (`Custom`): Opens the **Select pH probes** grid (`pH Probe 1` through `pH Probe 6`, channels `A1–A6`) so you can toggle one or more specific channels.
+2. Check for existing calibration badges: Probes that already have a saved calibration display a **`Calibrated`** badge (with the UTC timestamp of the last update, such as `Calibrated · <timestamp>`) on their card.
+3. Click **Next** to continue, or **Cancel** to reset all wizard selections back to their defaults.
+
+> **INFO**
+> If you choose **Specific probe**, at least one probe must be selected before **Next** is enabled.
+---
+
+### Step 2: Choose temperature reference
+
+Because pH electrode output depends on temperature, the wizard pairs your pH probe(s) with a temperature sensor.
+
+1. Open the **Temperature reference probe** dropdown and select the temperature probe you will place in the first buffer solution alongside your pH probe.
+2. Wait for the status text below the dropdown to confirm available probes (for example, `2 temperature probes available.`), then click **Next** (or **Back** to return to Step 1).
+
+> **How temperature readings are reused**
+> The temperature reference probe stabilizes **once**, at the first buffer solution. Because buffer temperatures are expected to be similar, that first stabilized temperature reading is reused for the remaining calibration points.
+---
+
+### Step 3: Calibrate (review setup & reference points)
+
+1. Check the summary box showing your **pH probe target** (e.g., `All pH probes (A1–A6)` or `A1, A3`) and **Temperature reference**.
+2. Review or edit the **Reference points**:
+   - **Point 1** (default `4.00`), **Point 2** (default `7.00`), and **Point 3** (default `10.00`).
+   - Up to **3 points** are supported.
+   - Values must be **distinct** and between **`0` and `14`**.
+   - Leave **Point 2** and/or **Point 3** blank for a **1-point** or **2-point** calibration.
+   - When calibration starts, the wizard automatically orders your reference points from lowest to highest pH.
+3. Follow the **Preparation instructions** shown on screen:
+   - Pour fresh buffer solutions for your entered reference pH values into clean containers, along with distilled water for rinsing.
+   - Rinse the selected pH probe(s) and temperature reference probe with distilled water and gently blot dry.
+4. Click **Calibrate** to start the live calibration session (or **Back** / **Cancel**).
+
+---
+
+### Step 4: Calibration tasks
+
+Each selected pH probe appears as a task card (`A1` / `pH Probe 1`, etc.) and runs sequentially. The subtitle at the top tracks overall progress (for example, `Temperature reference: <probe> · 0/6 completed`).
+
+For each probe, the wizard guides you through these substeps using a circular countdown ring and a live SSE chart:
+
+1. **Prepare (`7s` countdown)**
+   - *Prepare temperature sensor and pH probe*: Get both probes ready before placing them in the first buffer.
+2. **Put temperature sensor in the first buffer (first buffer only)**
+   - Place the temperature sensor in the first buffer solution.
+   - After an initial `4s` countdown, the circular ring switches to `…` and the wizard watches the live temperature chart (`-- °C`) until **5 consecutive samples** stay within **`0.15 °C`**.
+3. **Dip pH probe into each buffer (for each reference point)**
+   - Dip the active pH probe into the prompted buffer solution (ordered from lowest to highest pH).
+   - After an initial `3s` countdown, the wizard watches the live raw pH chart (`-- raw`) until **5 consecutive samples** stay within **`5` raw units**.
+4. **Clean probes between buffers (`9s` countdown)**
+   - Between reference points, rinse both the pH probe and the temperature sensor thoroughly with distilled water and gently blot dry before moving to the next buffer.
+
+#### Status indicators & controls during Step 4
+
+- **Task card status**: Each probe card shows **`Pending`**, **`Active`**, **`Saving...`**, **`Saved`**, or **`Save failed: <error>`**.
+- **Live SSE chart status**: Displays the stream state (`Connecting to live stream...`, `Waiting for device...`, `Connected`, `Live SSE`, or an error message) alongside the latest reading.
+- **Pause / Resume**: Temporarily freezes the countdown timer and stabilization checks if you need extra time to rinse or swap buffers. Click **Resume** when ready.
+- **Proceed anyway**: Appears below the live chart during temperature and pH stabilization substeps. Once at least **one** live sample has arrived (and while not paused), you can click **Proceed anyway** to accept the latest reading immediately instead of waiting for 5-sample stabilization.
+- **Cancel**: Stops the active stream and resets the wizard back to Step 1 with default settings.
+
+> **Use "Proceed anyway" with care**
+> Skipping stabilization records the latest reading right away. Only use **Proceed anyway** if you can see on the live chart that the sensor has settled or if you intentionally want a quick reading.
+---
+
+## Saving & Finishing
+
+- As soon as a probe completes its final reference point, AdvancedProber Platform automatically saves the calibration points (`reference_ph`, `raw_value`, and `temperature`) to the server.
+- Watch the task card status change from **`Active`** → **`Saving...`** → **`Saved`** (if saving fails, an error message appears on the card).
+- Once every probe is finished, **Pause** and **Cancel** are replaced by **Restart calibration**, which returns you to Step 1 if you want to calibrate another batch.
+
+> **Verify your calibration**
+> After saving, open [pH Monitoring](./ph-monitoring.md) (**All probes** or **Per probe**) to confirm that new readings appear as calibrated pH values without red diagonal hatching.
+
+---
+
+<!-- SOURCE: https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/probes-groups-events -->
+
+# Probes, Groups, and Events
+
+Use the **Probes**, **Groups**, and **Events** pages in the left sidebar to organize your sensors, group them by location or rack, and mark important moments directly on your charts.
+
+## Managing Probes (`#probes`)
+
+Click **Probes** in the left sidebar to open the probe inventory table. Each row shows a probe's **Name** (nickname), **Probe ID**, **Tag**, **Placement**, **Created** timestamp, and **Modified** timestamp.
+
+[Screenshot: Probes management table (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/probes.png)]### Searching, Sorting, and Batch Copying IDs
+
+1. **Search**: Type into the **Search by name, ID, tag, or group...** box at the top of the table to filter probes.
+2. **Sort**: Click any sortable column header (**Name**, **Probe ID**, **Tag**, **Created**, or **Modified**) to sort ascending or descending.
+3. **Refresh**: Click **Refresh** to reload the latest probe list from the server.
+4. **Pagination**: Use the pagination bar at the bottom of the table to switch pages or change how many rows appear per page (`10`, `20`, `50`, or `100`).
+5. **Batch copy IDs**: Check the boxes on the left side of one or more probe rows, then click **Copy IDs** in the batch action bar to copy all selected probe IDs to your clipboard (one per line).
+
+### Editing a Probe from the Row Menu (`⋮`)
+
+Click the **`⋮`** (three-dot) menu on the right side of any probe row to choose one of these actions:
+
+- **Rename probe**: Give the probe a friendly **Nickname** (for example, `Freezer-Top`). Leave the **Nickname** field empty and click **Save** to clear the nickname.
+- **Rename tag**: Assign or change a short **Tag** (for example, `rack-01`). Click **Save** to apply.
+  ::: warning Tag formatting rule
+  Tags can only contain **letters, numbers, and dashes (`-`)**. Spaces, symbols, and underscores are not allowed.
+  :::
+- **Set as interior** / **Set as exterior**: Mark the probe as the designated **Interior** or **Exterior** sensor, then confirm in the dialog. Setting a probe as interior automatically clears the interior role from any other probe (and clears exterior from this probe), and vice versa.
+- **Copy probe ID**: Copy just that probe's ID to your clipboard.
+- **Assign group**: Opens the **Assign probe to group** picker modal. Use **Search groups...** (or sort by **Group**, **Description**, or **Probes**) to find a group, then click **Assign** next to it. *(The group the probe already belongs to shows **Assigned**.)*
+- **Mark as expected** / **Mark as not expected**: Toggle whether the probe is expected to report regularly, then confirm in the dialog.
+  ::: tip Why mark a probe as expected?
+  When a probe is marked as **expected**, the platform can raise missing-data alerts if that probe stops appearing in temperature batches. Mark spare or retired probes as **not expected** to avoid false alerts.
+  :::
+
+## Annotating Charts with Events (`#events`)
+
+Click **Events** in the left sidebar to create operator annotations—such as maintenance windows, door openings, or calibration runs—that appear directly on temperature charts. The table lists **Type** (**Point** or **Range**), **Title**, **Starts (UTC)**, **Ends (UTC)**, and **Updated**.
+
+[Screenshot: Operator events table (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/events.png)]### Creating a Point or Range Event
+
+1. Click **Create event** in the toolbar to open the **Create event** modal.
+2. Choose the **Event type**:
+   - **Point**: Marks a single moment in time (only **Start date (UTC)** and **Start time (UTC)** are shown).
+   - **Range**: Marks a span of time with both **Start** and **End** date/time fields.
+3. Enter a **Title** and, optionally, a **Description (optional)** and **Color (optional)** hex code (a color is pre-filled for you automatically).
+4. Set **Start date (UTC)** (`YYYY-MM-DD`) and **Start time (UTC)** (`HH:MM`). If you chose **Range**, also set **End date (UTC)** and **End time (UTC)**.
+5. Click **Save**.
+
+> **Event times are always UTC**
+> All event start and end timestamps in the **Events** table and modal use **UTC** so they line up consistently across devices and exported charts.
+### Searching, Editing, and Deleting Events
+
+- **Search & paginate**: Type into **Search events...** to filter by title, description, or type (**Point** / **Range**), click **Refresh** to reload, or use the pagination bar at the bottom (`20`, `50`, `100`, or `200` rows per page).
+- **Edit or Delete**: Click **`⋮`** on any event row and choose **Edit** to update its details, or **Delete** (then confirm **Delete** in the **Delete event** dialog) to permanently remove it.
+
+---
+
+<!-- SOURCE: https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/raw-data -->
+
+# Raw Data
+
+When you need to inspect exact, unaggregated temperature readings directly from the database—for auditing, debugging, or copying CSV rows—use the **Raw data** section in the left sidebar.
+
+[Screenshot: Raw data view (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/raw-data.png)]## Choosing a Raw Data Mode
+
+Expand **Raw data** in the left sidebar and pick one of the four modes:
+
+| Sidebar Item | Route | What It Loads |
+| --- | --- | --- |
+| **By probe** | `#raw-data-probe` | Readings for **one selected probe** within a UTC time range. |
+| **By date and time** | `#raw-data-datetime` | Readings for **all probes** within a UTC time range. |
+| **By group** | `#raw-data-group` | Readings for **every probe in one group** within a UTC time range. |
+| **By tag** | `#raw-data-tag` | Readings for **every probe with a specific tag** within a UTC time range. |
+
+## Step-by-Step: Loading Raw Readings
+
+1. Open one of the four **Raw data** pages from the sidebar.
+2. Select your target (if required):
+   - **By probe**: Click **Choose a probe** to open the **Choose a probe** picker modal, search by probe name, ID, tag, or group, and click **Select**.
+   - **By group**: Click **Choose a group** to open the **Choose a group** picker modal, search by group name or description, and click **Select**.
+   - **By tag**: Click **Choose a tag** to open the **Choose a tag** picker modal, search tags, and click **Select**.
+   - **By date and time**: No picker is shown because all probes are included automatically.
+3. Check the **From date**, **From time (UTC)**, **To date**, and **To time (UTC)** fields.
+   ::: tip Default 24-hour range & remembered selections
+   - When you first open a Raw data view, the date and time fields are automatically pre-filled with the **last 24 hours in UTC**.
+   - When switching between **By probe** and **By date and time**, the app remembers the date/time values (and selected probe) you entered for each mode.
+   :::
+4. Click **Load raw data** (or **Load all probes** in **By date and time** mode).
+
+> **Validating your selection and UTC range**
+> - You must pick a target first in **By probe**, **By group**, or **By tag** mode (otherwise you will see `Choose a probe first.`, `Choose a group first.`, or `Choose a tag first.`).
+> - Both **From** and **To** dates (`YYYY-MM-DD`) and times (`HH:MM`) must be valid **UTC** values.
+> - **From** must be earlier than **To**, otherwise an error banner appears (`From must be earlier than To.`).
+## Understanding the CSV Output
+
+The results appear in a scrollable monospace CSV block directly below the controls.
+
+- **By probe** includes these 9 columns:
+  `id`, `boot_id`, `batch_id`, `temperature`, `acquired_at`, `batch_timestamp`, `acquisition_time_ms`, `acquisition_time_per_probe_ms`, `created_at`
+- **By date and time**, **By group**, and **By tag** include **`probe_id`** right after `id` (10 columns total):
+  `id`, `probe_id`, `boot_id`, `batch_id`, `temperature`, `acquired_at`, `batch_timestamp`, `acquisition_time_ms`, `acquisition_time_per_probe_ms`, `created_at`
+
+| Column | Meaning |
+| --- | --- |
+| `id` | Unique database row ID for the reading. |
+| `probe_id` | Probe identifier *(included in **By date and time**, **By group**, and **By tag** views)*. |
+| `boot_id` | Device boot session ID active when the reading was taken. |
+| `batch_id` | Batch identifier grouping readings collected together. |
+| `temperature` | Recorded temperature value. |
+| `acquired_at` | Timestamp when the probe reading was acquired. |
+| `batch_timestamp` | Timestamp of the acquisition batch. |
+| `acquisition_time_ms` | Total time (in milliseconds) for the batch acquisition. |
+| `acquisition_time_per_probe_ms` | Average acquisition time (in milliseconds) per probe. |
+| `created_at` | Timestamp when the server stored the reading. |
+
+> **Looking for downloadable Excel or formatted CSV files?**
+> If you want a downloadable `.xlsx` or `.csv` file with friendly headers instead of raw database rows, use the **Export CSV** / **Export Excel** buttons or the chart **`⋮`** menu covered in [Export & Settings](./export-and-settings.md).
+
+---
+
+<!-- SOURCE: https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/device-logs-activity -->
+
+# Device Logs & Activity
+
+The **Device logs** menu and **Device activity** page help you monitor hardware health, boot cycles, diagnostic telemetry, and request traffic over time.
+
+## Device Logs Overview
+
+Expand **Device logs** in the left sidebar to access four diagnostic views:
+
+[Screenshot: Device logs overview (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/device-logs.png)]### 2. Hourly Diagnostics (`#hourly-diagnostics`)
+
+**Hourly diagnostics** displays periodic health reports sent by the device, with columns for **ID**, **Boot ID**, **Report type**, **Uptime**, **Free SRAM**, **Duration**, **Device time**, and **Received time**.
+
+1. Use **Search boot IDs...** to filter reports by boot ID, click any column header to sort, or click **Refresh** to reload.
+2. **Click any row** to open the **Hourly diagnostic** slide-over panel on the right with the complete structured report, including nested fields, color-coded health flags (**Yes** / **No**), and per-probe diagnostic tables.
+
+---
+
+### 3. Probe Activity (`#device-logs-events`)
+
+**Probe activity** visualizes how often each probe reported over five-minute buckets.
+
+1. Set a custom **From date** (`YYYY-MM-DD`), **From time (UTC)** (`HH:MM`), **To date** (`YYYY-MM-DD`), and **To time (UTC)** (`HH:MM`) range and click **Load activity**—or click a **Quick range** button: **Last 6 hours**, **Last 24 hours**, or **Last 7 days**.
+2. Review the four summary tiles at the top: **Total activity**, **Active probes**, **Active buckets**, and **Timeline coverage**.
+3. Below the summary, **Activity by probe** shows one bar-chart card per active probe, followed by a summary table (**Probe ID**, **Total activity**, **Active buckets**, **Last activity (UTC)**).
+
+#### Synchronized Hover Across All Probe Cards
+
+Hover your mouse over any bar chart in **Activity by probe** to inspect a specific five-minute bucket:
+
+- Every visible probe card highlights the **same time bucket** simultaneously with a vertical crosshair, highlighted bar, and dot.
+- Each card displays its own tooltip with the **exact activity count** and **UTC timestamp** for that bucket, making it easy to spot which probes went silent or spiked at the exact same moment.
+
+[Animated Tutorial: Synchronized hover across probe activity cards (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/device-logs-hover.gif)]> **Exporting individual probe activity charts**
+> Each probe card has a **`⋮`** export menu in the corner so you can save that probe's activity chart as a PNG (**Save image**, **Save image (large)**, **Save image (custom)**), **Save as Excel**, or **Save as CSV**.
+---
+
+### 4. Errors & Warnings (`#device-logs-errors`)
+
+**Errors & warnings** separates probe health alerts into two side-by-side panels: **Errors** and **Warnings**.
+
+1. **Filter by time (optional)**: Enter **From date**, **From time (UTC)**, **To date**, and **To time (UTC)** and click **Apply range**, or click **Clear** to remove the range filter. *(By default, the last 24 hours in UTC are loaded.)*
+2. **Switch status tabs**:
+   - **Open** — active alerts that have not been acknowledged yet.
+   - **Acknowledged** — alerts that an operator has already reviewed.
+3. **Search, sort, and refresh**: Each panel has its own search box (**Search probe, boot, code, or message**), sort dropdown (**Newest first**, **Oldest first**, **Probe ID**, **Boot ID**, **Code**, **Message**, **Record ID**), **Refresh** button, and pagination (`20`, `50`, `100`, or `200` items per page).
+4. **Acknowledge or Reopen**:
+   - On an **Open** log card, click **ACK** to mark it acknowledged (it moves to the **Acknowledged** tab).
+   - On an **Acknowledged** log card, click **REOPEN** to move it back to **Open**.
+
+---
+
+## Device Activity (`#device-activity`)
+
+Click **Device activity** in the left sidebar to view combined request traffic across all device endpoints.
+
+[Screenshot: Device activity chart and breakdown (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/device-activity.png)]1. Choose a UTC time range (**From date**, **From time (UTC)**, **To date**, **To time (UTC)**) and click **Load activity**, or click a **Quick range** button (**Last 6 hours**, **Last 24 hours**, or **Last 7 days**).
+2. Review the summary tiles: **Total activity**, **Activity streams**, **Active buckets**, and **Timeline coverage**.
+3. Hover over the **Activity by five-minute bucket** bar chart to see a **top-anchored breakdown tooltip** showing:
+   - Total request count (for example, `120 requests`) and exact UTC timestamp for that five-minute bucket.
+   - A per-endpoint breakdown (`[endpoint]`) listing how many **boot IDs** (and any legacy data) contributed requests, sorted from highest to lowest.
+4. Scroll down to the table to inspect **Endpoint**, **Boot ID**, **Total requests**, **Active buckets**, and **Last activity (UTC)** for each stream.
+5. Use the **`⋮`** menu on the **Activity by five-minute bucket** chart card to export the chart as a PNG, Excel, or CSV file.
+
+---
+
+<!-- SOURCE: https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/guide/export-and-settings -->
+
+# Export & Settings
+
+AdvancedProber Platform lets you export charts as watermarked PNG images and export chart or table data as Excel (`.xlsx`) or CSV (`.csv`) files. You can also configure your default image save behavior in **Settings**.
+
+## Exporting from Any Chart Card (`⋮` Menu)
+
+Every temperature chart card, probe activity card, and device activity card includes a **`⋮`** (three-dot) menu in the corner.
+
+[Screenshot: Chart export overflow menu (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/export-menu.png)]Click **`⋮`** to choose one of these actions:
+
+- **Save image**: Exports a crisp PNG image of the chart at standard resolution (`1.25x` scale).
+- **Save image (large)**: Exports a high-resolution PNG (`3x` scale) suitable for reports and presentations.
+- **Save image (start from 0)**: Forces the Y-axis to start from `0` *(available on temperature charts)*.
+- **Save image (custom)**: Opens the **Save image (custom)** modal for full control over destination, events, resolution, and notes.
+- **Save as Excel**: Exports the chart's underlying data to an `.xlsx` spreadsheet with human-readable headers.
+- **Save as CSV**: Exports the chart's underlying data to a `.csv` file with programmatic snake_case headers (for example, `timestamp_utc` and `temperature_c`).
+
+### Using the Custom Image Export Modal
+
+[Animated Tutorial: Custom chart export modal (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/export-chart-modal.gif)]When you click **Save image (custom)**, the modal (`#chart-export-custom-modal`) gives you four options:
+
+1. **Save location**: Choose **Default (Documents / AdvancedProber-Platform)** or **Custom** (then click **Browse** next to **Custom folder** to pick any folder).
+2. **Show events**: Checked by default. Uncheck if you want a clean chart without operator event overlays.
+3. **High resolution (large)**: Check to export at `3x` scale.
+4. **Custom notes (optional)**: Type a note that will be printed in the bottom-left footer of the exported PNG (`Note: ...`).
+5. Click **Save** to export (or **Cancel** to close without saving).
+
+### Export Watermarks & Metadata Footer
+
+Every exported PNG automatically includes:
+- A subtle centered **AdvancedProber Systems** watermark (with the app logo) over the plot area.
+- A **metadata footer** at the bottom showing:
+  - **Left side**: Your custom **Note** (if added) and probe/group/tag/scope details.
+  - **Right side**: The **AdvancedProber Platform** brand, **Exported at** UTC timestamp, and range metadata.
+
+## Application Settings (`#settings`)
+
+Click **Settings** at the bottom of the left sidebar to configure global preferences.
+
+[Screenshot: Settings page (https://advancedprober-ecosystem.github.io/AdvancedProber_Documentations/media/settings.png)]### Image Save Location
+
+Under **Image save location** (`#settings-graph-save-location`), choose where quick chart exports (**Save image**, **Save image (large)**, and **Save image (start from 0)**) are saved:
+
+- **Documents / AdvancedProber-Platform**: Saves PNGs automatically into your `Documents/AdvancedProber-Platform` folder without showing a file dialog each time.
+- **Ask every save** *(default)*: Prompts you with a save dialog every time you export a chart image so you can pick the filename and folder.
+
+> **About Timezones & Server Settings**
+> - **Settings** currently manages **Image save location** (host/server connection settings are not configured here).
+> - **Temperatures** and **pH** custom time-range pickers include per-field timezone dropdowns (defaulting to **UTC (UTC+0)**).
+> - **Events**, **Raw data**, **Device logs**, and **Device activity** always operate in **UTC** to keep timestamps consistent across devices.
+
+---
