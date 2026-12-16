@@ -1,0 +1,53 @@
+/* Clean styling for screenshots, GIFs, and beginner-friendly visual guides */
+
+.vp-doc img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem auto 0.5rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  background-color: var(--vp-c-bg-soft);
+}
+
+.dark .vp-doc img {
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+}
+
+.vp-doc figure {
+  margin: 1.5rem 0;
+}
+
+.vp-doc figure img {
+  margin: 0 auto;
+}
+
+.vp-doc figcaption,
+.vp-doc p > img + br + em,
+.vp-doc p:has(> img) + p > em:only-child {
+  display: block;
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--vp-c-text-2);
+}
+
+/* Responsive tables on narrow viewports */
+.vp-doc table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+  .vp-doc img {
+    margin: 1rem auto 0.5rem;
+    border-radius: 8px;
+  }
+
+  .vp-doc figure {
+    margin: 1rem 0;
+  }
+}
